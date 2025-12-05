@@ -1,0 +1,132 @@
+
+:root {
+    --bg-dark: #121217; 
+    --accent-purple: #9b59b6; 
+    --accent-green: #2ecc71;  
+    --text-light: #ecf0f1; 
+    --text-secondary: #bdc3c7; 
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background: linear-gradient(135deg, #121217 0%, #1a1525 50%, #121217 100%); 
+    color: var(--text-light);
+    min-height: 100vh;
+    padding-bottom: 70px; 
+}
+
+h1, h2, h3 {
+    color: var(--text-light);
+    margin-top: 0;
+}
+h2 {
+    border-bottom: 2px solid var(--accent-purple);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    display: inline-block;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: #1a1a20; 
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+
+header {
+    background-color: var(--bg-dark);
+    padding: 20px 40px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+header h1 {
+    font-size: 1.8em;
+    color: var(--accent-green);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--accent-purple);
+}
+
+
+#manim haxda h2 {
+    color: var(--accent-green);
+    font-size: 2.5em;
+    border: none;
+}
+
+#menim haqdimda p {
+    color: var(--text-secondary);
+    font-size: 1.1em;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    background: rgba(18, 18, 23, 0.8); 
+    backdrop-filter: blur(5px); 
+    font-size: 0.8em;
+    border-top: 1px solid var(--border-color);
+}
+
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul {
+        margin-top: 15px;
+    }
+    nav ul li {
+        display: block;
+        margin: 8px 0;
+    }
+    
+    main {
+        padding: 10px;
+    }
+
+    footer {
+        position: static;
+        margin-top: 20px;
+    }
+}
